@@ -1,0 +1,44 @@
+body{
+    max-width: 1170px;
+    background-color: rgb(247, 245, 243);
+    margin: 0 auto;
+}
+.card-section{
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    gap: 50px;
+    /* flex-wrap: wrap; */
+}
+.card{
+    width: 400px;
+    border: 2px solid saddlebrown;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.203);
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card:hover{
+    background-color: rgb(145, 206, 185);
+}
+.card h3{
+    font-size: 2em;
+    font-weight: 700;
+}
+.card h4{
+    font-size: 1.25em;
+}
+.card p{
+    text-align: justify;
+}
+/* .tomi{
+    height: ;
+} */
+footer a{
+    text-align: center;
+}
